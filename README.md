@@ -1,49 +1,26 @@
-# Data Visualization using Power BI
+# US City Populations in Power BI
 
-## Overview
-This repository demonstrates how business problems are translated into clear, reliable Power BI dashboards.
+A small practice project that uses Python to reshape census-style data and Power BI to explore it. It shows the largest US cities by population for each decade from 1790 to 1990.
 
-The focus is not just on visuals, but on:
-- Defining meaningful KPIs
-- Designing clean semantic models
-- Ensuring metrics are consistent and explainable to stakeholders
+## What it does
 
-All examples are based on sample or sanitized data.
+1. **Reshape:** the source file has one row per city and one column per decade. `Student_Prithvi.py` turns it into one row per city and decade.
+2. **Rank:** the script sorts the cities by population within each decade and gives each one a rank.
+3. **Visualize:** the Power BI report plots the cities on a scatter chart, with a slicer to choose which ranks to show. It also adds a Workforce measure.
 
----
+## Files
 
-## Business Problem
-Stakeholders needed visibility into performance trends and key drivers to support operational and strategic decisions.
+| File | What it is |
+|---|---|
+| `Largest_Cities.csv` | Source data, one column per decade |
+| `Student_Prithvi.py` | Python script that reshapes and ranks the data |
+| `FinalList.csv` | Output of the script, loaded into Power BI |
+| `Student_Prithvi.pbix` | Power BI report |
+| `Student_Prithvi.mp4` | Video that goes with the project |
+| `Data Visualization using PowerBI Desktop.docx` | Screenshots of each step |
 
-The challenge was to:
-- Identify the right KPIs
-- Avoid metric duplication or conflicting definitions
-- Present insights in a way that is easy to consume for non-technical users
+To run the script, change the two file paths in it to match your computer.
 
----
+**Tools:** Python, Power BI Desktop, DAX
 
-## Approach
-1. Understood the business context and decision points
-2. Defined KPIs with clear business and technical definitions
-3. Modeled data to support reusable measures
-4. Built Power BI reports focused on clarity and usability
-
----
-
-## Tools and Techniques
-- Power BI Desktop
-- DAX for KPI calculations
-- Data modeling best practices
-- Visual design focused on interpretability
-
----
-
-## Key Highlights
-- Clean separation of data model and visuals
-- Reusable and well-defined measures
-- Dashboard layouts optimized for stakeholder consumption
-
----
-
-## Notes
-This repository focuses on reporting logic and design patterns rather than specific datasets.
+For recent work, see my [portfolio](https://prithvigude.github.io/portfolio/).
